@@ -6,7 +6,7 @@ A small [json-server](https://github.com/typicode/json-server) mock used in Sept
 
 ## Running it
 
-It uses pnpm:
+It uses pnpm 8, which matches the lockfile:
 
 ```sh
 pnpm install --frozen-lockfile
