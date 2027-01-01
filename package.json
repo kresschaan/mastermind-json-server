@@ -1,7 +1,8 @@
 {
   "name": "json-server-vercel",
   "version": "1.0.0",
-  "description": "Deploy JSON Server to Vercel",
+  "private": true,
+  "description": "Superseded json-server mock for the Mastermind website",
   "main": "api/server.js",
   "scripts": {
     "start": "node api/server.js"
